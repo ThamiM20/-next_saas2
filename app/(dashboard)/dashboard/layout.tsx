@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Button } from '@/components/ui/button';
-import { Users, Settings, Shield, Activity, Menu } from 'lucide-react';
+import { Users, Settings, Shield, Activity, Menu, Mail, FileText, LayoutDashboard } from 'lucide-react';
 
 export default function DashboardLayout({
   children
@@ -18,7 +18,10 @@ export default function DashboardLayout({
     { href: '/dashboard', icon: Users, label: 'Team' },
     { href: '/dashboard/general', icon: Settings, label: 'General' },
     { href: '/dashboard/activity', icon: Activity, label: 'Activity' },
-    { href: '/dashboard/security', icon: Shield, label: 'Security' }
+    { href: '/dashboard/security', icon: Shield, label: 'Security' },
+    { href: '/dashboard/email/provide-email', icon: Mail, label: 'Provide Email' },
+    { href: '/dashboard/email/dashboard', icon: FileText, label: 'Email Dashboard' },
+    { href: '/dashboard/email/device-preview', icon: LayoutDashboard, label: 'Device Preview' }
   ];
 
   return (
